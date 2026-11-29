@@ -11,6 +11,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## String
@@ -18,6 +19,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0038-count-and-say](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0038-count-and-say/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -155,4 +157,12 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0933-number-of-recent-calls](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0933-number-of-recent-calls/) | Easy |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 <!---LeetCode Topics End-->
