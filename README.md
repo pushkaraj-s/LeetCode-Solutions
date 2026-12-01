@@ -45,6 +45,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [1207-unique-number-of-occurrences](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,11 +65,13 @@ Each folder is named after the problem number and title and contains the solutio
 | [0189-rotate-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +97,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0169-majority-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0621-task-scheduler](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
