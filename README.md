@@ -21,6 +21,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0151-reverse-words-in-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0649-dota2-senate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0649-dota2-senate/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -142,6 +143,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0605-can-place-flowers](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0621-task-scheduler](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
+| [0649-dota2-senate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0649-dota2-senate/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,6 +179,7 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0622-design-circular-queue](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0622-design-circular-queue/) | Medium |
+| [0649-dota2-senate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0649-dota2-senate/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
