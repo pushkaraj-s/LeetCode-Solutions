@@ -28,6 +28,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -132,11 +133,13 @@ Each folder is named after the problem number and title and contains the solutio
 | [0394-decode-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0735-asteroid-collision](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
