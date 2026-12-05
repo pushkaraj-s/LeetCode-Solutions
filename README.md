@@ -177,6 +177,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0841-keys-and-rooms](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
@@ -184,6 +185,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0841-keys-and-rooms](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -218,4 +220,8 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0841-keys-and-rooms](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 <!---LeetCode Topics End-->
