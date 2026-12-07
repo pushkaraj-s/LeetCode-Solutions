@@ -1,0 +1,30 @@
+class Solution {
+public:
+    void dfs(int i, vector<vector<int>>& adj, vector<bool>& vis){
+        vis[i] = true;
+
+        for(int j=0; j < adj[i].size(); j++){
+            if(adj[i][j] == 1 && !vis[j]){
+                dfs(j, adj, vis);
+            }
+        }
+    }
+
+    int findCircleNum(vector<vector<int>>& isConnected) {
+        int provinces = 0;
+        int n = isConnected.size(); // n * n
+
+        vector<bool> vis(isConnected.size());
+
+        for(int i=0; i < n; i++){
+            if(!vis[i]){
+                dfs(i, isConnected, vis);
+                // Total number of calls to dfs will tell us no of provinces
+                provinces++;
+            }
+        }
+        
+        
+        return provinces;
+    }
+};
