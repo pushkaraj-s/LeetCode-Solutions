@@ -11,6 +11,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
+| [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
@@ -38,6 +39,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0190-reverse-bits/) | Easy |
 | [0231-power-of-two](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
+| [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0461-hamming-distance](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0461-hamming-distance/) | Easy |
 ## Array
@@ -50,6 +52,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0198-house-robber](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0217-contains-duplicate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0334-increasing-triplet-subsequence](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0605-can-place-flowers](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
@@ -99,6 +102,7 @@ Each folder is named after the problem number and title and contains the solutio
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -110,6 +114,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0169-majority-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0217-contains-duplicate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0621-task-scheduler](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0706-design-hashmap](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0706-design-hashmap/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -132,6 +137,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0169-majority-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0621-task-scheduler](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
