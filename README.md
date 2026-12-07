@@ -186,6 +186,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0700-search-in-a-binary-search-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
@@ -210,6 +211,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0700-search-in-a-binary-search-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Interactive
@@ -255,4 +257,8 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
