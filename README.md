@@ -198,6 +198,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -207,6 +208,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0547-number-of-provinces](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -215,6 +217,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0547-number-of-provinces](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -223,6 +226,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
