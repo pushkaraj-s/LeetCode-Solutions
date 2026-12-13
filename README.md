@@ -74,6 +74,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [1732-find-the-highest-altitude](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
+| [2352-equal-row-and-column-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -135,6 +136,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [1657-determine-if-two-strings-are-close](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2352-equal-row-and-column-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -180,6 +182,7 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0735-asteroid-collision](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
+| [2352-equal-row-and-column-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Prefix Sum
@@ -303,4 +306,8 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2352-equal-row-and-column-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 <!---LeetCode Topics End-->
