@@ -176,6 +176,7 @@ Each folder is named after the problem number and title and contains the solutio
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0394-decode-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -198,6 +199,7 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0225-implement-stack-using-queues](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0622-design-circular-queue](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0706-design-hashmap](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0706-design-hashmap/) | Easy |
 | [0933-number-of-recent-calls](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0933-number-of-recent-calls/) | Easy |
@@ -261,6 +263,7 @@ Each folder is named after the problem number and title and contains the solutio
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0622-design-circular-queue](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0649-dota2-senate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0649-dota2-senate/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0933-number-of-recent-calls/) | Easy |
