@@ -9,6 +9,7 @@ Each folder is named after the problem number and title and contains the solutio
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0067-add-binary](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0067-add-binary/) | Medium |
 | [0189-rotate-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
@@ -91,6 +92,7 @@ Each folder is named after the problem number and title and contains the solutio
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0141-linked-list-cycle](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -148,6 +150,7 @@ Each folder is named after the problem number and title and contains the solutio
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0206-reverse-linked-list](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
