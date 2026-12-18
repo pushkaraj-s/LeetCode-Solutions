@@ -332,4 +332,5 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1114-print-in-order](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1114-print-in-order/) | Easy |
+| [1115-print-foobar-alternately](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1115-print-foobar-alternately/) | Medium |
 <!---LeetCode Topics End-->
