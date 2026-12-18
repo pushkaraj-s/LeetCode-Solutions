@@ -73,6 +73,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0706-design-hashmap](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0706-design-hashmap/) | Easy |
 | [0724-find-pivot-index](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [0735-asteroid-collision](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
+| [0739-daily-temperatures](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -191,6 +192,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0225-implement-stack-using-queues](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0394-decode-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
+| [0739-daily-temperatures](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
@@ -333,4 +335,8 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [1114-print-in-order](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1114-print-in-order/) | Easy |
 | [1115-print-foobar-alternately](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1115-print-foobar-alternately/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0739-daily-temperatures](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 <!---LeetCode Topics End-->
