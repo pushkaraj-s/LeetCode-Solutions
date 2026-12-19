@@ -11,33 +11,30 @@
 class Solution {
 public:
     bool isPalindrome(ListNode* head) {
-        // We can create array of this linked list
-        // Use 2 pointer approach to check palindrome
-        // This will be Time: O(n) and Space: O(n)
+        // We can use fast and slow pointer
+        // Use stack and keep adding elements until we reach middle of LL
+        // Start comparing stack.top() and pop
 
-        vector<int> arr;
-        int st = 0;
-        int end = 0;
+        stack<int> s;
+        ListNode* slow = head;
+        ListNode* fast = head;
 
-        ListNode* temp = head;
-
-        // Copy LL into a vector
-        while(temp != nullptr){
-            arr.push_back(temp->val);
-            temp = temp->next;
+        while(fast != nullptr && fast->next != nullptr){
+            s.push(slow->val);
+            slow = slow->next;
+            fast = fast->next->next;
         }
 
-        end = arr.size() - 1;
-        cout << end << endl;
-        cout << st << endl;
+        if(fast != nullptr){
+            slow = slow->next;
+        }
 
-        // Check for palindrome
-        while(st < end){
-            if(arr[st] != arr[end]){
-                return false;    
+        while(slow != nullptr && !s.empty()){
+            if(s.top() != slow->val){
+                return false;
             }
-            st++;
-            end--;
+            s.pop();
+            slow = slow->next;
         }
 
         return true;
