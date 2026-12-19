@@ -1,40 +1,44 @@
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     ListNode *next;
- *     ListNode() : val(0), next(nullptr) {}
- *     ListNode(int x) : val(x), next(nullptr) {}
- *     ListNode(int x, ListNode *next) : val(x), next(next) {}
- * };
- */
+
 class Solution {
 public:
     bool isPalindrome(ListNode* head) {
-        // We can use fast and slow pointer
-        // Use stack and keep adding elements until we reach middle of LL
-        // Start comparing stack.top() and pop
 
-        stack<int> s;
+        // Step 1: Find the middle
         ListNode* slow = head;
         ListNode* fast = head;
 
-        while(fast != nullptr && fast->next != nullptr){
-            s.push(slow->val);
+        while(fast != nullptr && fast->next != nullptr) {
             slow = slow->next;
             fast = fast->next->next;
         }
 
-        if(fast != nullptr){
+        // Skip middle node for odd-length lists
+        if(fast != nullptr) {
             slow = slow->next;
         }
 
-        while(slow != nullptr && !s.empty()){
-            if(s.top() != slow->val){
+        // Step 2: Reverse the second half
+        ListNode* prev = nullptr;
+
+        while(slow != nullptr) {
+            ListNode* temp = slow->next;
+            slow->next = prev;
+            prev = slow;
+            slow = temp;
+        }
+
+        // Step 3: Compare both halves
+        ListNode* left = head;
+        ListNode* right = prev;
+
+        while(right != nullptr) {
+
+            if(left->val != right->val) {
                 return false;
             }
-            s.pop();
-            slow = slow->next;
+
+            left = left->next;
+            right = right->next;
         }
 
         return true;
