@@ -11,45 +11,52 @@
 class Solution {
 public:
     ListNode* reverseBetween(ListNode* head, int left, int right) {
-        
-        if(head == nullptr || head->next == nullptr || left == right){
+        // Add anchor points at (left-1)th node and (right+1)th node
+        // Reverse LL between left and right
+        // At end attach (left-1) and (right+1) nodes to reversed LL
+
+        if(head == nullptr || head->next == nullptr || right == left){
             return head;
         }
 
-        vector<int> vec;
+        // 1 2 3 4 5
+        // ^       ^
+        //t1       t2
 
+        ListNode dummy(0);
+        dummy.next = head;
+
+        ListNode* t1 = &dummy;
+        ListNode* t2 = nullptr;
         ListNode* temp = head;
-        ListNode* leftPtr = nullptr;
-
         int pos = 1;
 
-        // Move to the left position
         while(pos < left){
-            temp = temp->next;
+            t1 = temp; // This will track (left-1)th node
+            temp = temp->next; // left node
             pos++;
         }
 
-        leftPtr = temp;
+        ListNode* prev = nullptr;
+        ListNode* curr = temp;
+        ListNode* Nxt = temp->next;
 
-        // Collect values from left to right (inclusive)
+        // Reverse LL
         while(pos <= right){
-            vec.push_back(temp->val);
-            temp = temp->next;
+            curr->next = prev;
+            prev = curr;
+            curr = Nxt;
+            if(curr != nullptr){
+                Nxt = curr->next;
+            }
+            
             pos++;
         }
 
-        reverse(vec.begin(), vec.end());
-        int n = vec.size();
+        t1->next = prev;
+        temp->next = curr;
 
-        for(int i; i < n; i++){
-            cout << vec[i] << endl;
-        }
+        return dummy.next;
 
-        for(int i=0; i < n; i++){
-            leftPtr->val = vec[i];
-            leftPtr = leftPtr->next; 
-        }
-
-        return head;
     }
 };
