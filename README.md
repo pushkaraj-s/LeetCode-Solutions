@@ -96,6 +96,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0024-swap-nodes-in-pairs](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
+| [0092-reverse-linked-list-ii](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0206-reverse-linked-list/) | Easy |
