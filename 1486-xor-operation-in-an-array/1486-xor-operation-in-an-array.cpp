@@ -6,9 +6,6 @@ public:
 
         for(int i=0; i < n; i++){
             arr.push_back(start + 2 * i);
-        }
-
-        for(int i=0; i < n; i++){
             XOR ^= arr[i];
         }
 
