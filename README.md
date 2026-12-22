@@ -29,6 +29,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0067-add-binary](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0067-add-binary/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0242-valid-anagram](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0394-decode-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
@@ -152,6 +153,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0169-majority-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0217-contains-duplicate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0621-task-scheduler](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0706-design-hashmap](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0706-design-hashmap/) | Easy |
@@ -182,6 +184,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0015-3sum](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0169-majority-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0621-task-scheduler](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
