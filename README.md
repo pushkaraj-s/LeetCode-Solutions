@@ -18,6 +18,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+| [1486-xor-operation-in-an-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -51,6 +52,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0342-power-of-four](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0461-hamming-distance](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0461-hamming-distance/) | Easy |
+| [1486-xor-operation-in-an-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
