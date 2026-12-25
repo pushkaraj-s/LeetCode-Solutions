@@ -63,6 +63,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0015-3sum](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0027-remove-element/) | Easy |
 | [0053-maximum-subarray](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
@@ -121,6 +122,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0011-container-with-most-water](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0027-remove-element/) | Easy |
+| [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -184,6 +186,7 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
+| [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
@@ -364,4 +367,12 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
