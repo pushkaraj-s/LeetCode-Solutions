@@ -61,6 +61,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0011-container-with-most-water](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0027-remove-element/) | Easy |
 | [0053-maximum-subarray](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
@@ -121,6 +122,7 @@ Each folder is named after the problem number and title and contains the solutio
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0027-remove-element/) | Easy |
 | [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
