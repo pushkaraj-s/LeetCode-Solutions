@@ -52,6 +52,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0067-add-binary](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0067-add-binary/) | Medium |
 | [0136-single-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0190-reverse-bits/) | Easy |
+| [0201-bitwise-and-of-numbers-range](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0231-power-of-two](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
