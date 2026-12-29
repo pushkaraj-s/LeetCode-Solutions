@@ -1,7 +1,7 @@
 class Solution {
 public:
     int firstUniqChar(string s) {
-        map<int, int> counts;
+        unordered_map<int, int> counts;
 
         for(char ch : s){
             counts[ch]++;
