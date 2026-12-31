@@ -229,6 +229,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0020-valid-parentheses](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0094-binary-tree-inorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0143-reorder-list](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0143-reorder-list/) | Medium |
+| [0144-binary-tree-preorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0225-implement-stack-using-queues](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
@@ -283,6 +284,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0094-binary-tree-inorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0437-path-sum-iii](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0437-path-sum-iii/) | Medium |
@@ -296,6 +298,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0094-binary-tree-inorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0437-path-sum-iii](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0437-path-sum-iii/) | Medium |
@@ -321,6 +324,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0094-binary-tree-inorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0144-binary-tree-preorder-traversal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0437-path-sum-iii](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0437-path-sum-iii/) | Medium |
