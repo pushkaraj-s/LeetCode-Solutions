@@ -159,6 +159,7 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -342,6 +343,7 @@ Each folder is named after the problem number and title and contains the solutio
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
