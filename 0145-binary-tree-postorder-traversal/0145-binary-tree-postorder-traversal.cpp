@@ -27,7 +27,7 @@ public:
             TreeNode* current = s1.top();
             s1.pop();
 
-            ans.push_back(current->val);
+            s2.push(current);
 
             if(current->left != nullptr){
                 s1.push(current->left);
@@ -39,7 +39,10 @@ public:
 
         }
 
-       reverse(ans.begin(), ans.end());
+        while(!s2.empty()){
+            ans.push_back(s2.top()->val);
+            s2.pop();
+        }
 
         return ans;
     }
