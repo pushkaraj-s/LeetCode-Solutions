@@ -11,35 +11,23 @@
  */
 class Solution {
 public:
+    void inOrder(vector<int>& ans, TreeNode* node){
+        if(node == nullptr){
+            return;
+        }
+
+        inOrder(ans, node->left);
+        ans.push_back(node->val);
+        inOrder(ans, node->right);
+
+        return;
+    }
+
+
     vector<int> inorderTraversal(TreeNode* root) {
-        // In-order = Left Subtree -> root -> Right Subtree
-
-        stack<TreeNode*> s;
         vector<int> ans;
-
-        if(root == nullptr){
-            return ans;
-        }
-
-        TreeNode* current = root;
-
-        while(current != nullptr || !s.empty()){
-
-            // Keep going left
-            while(current != nullptr){
-            s.push(current);
-            current = current->left;
-            }
-            
-            // Process stack top node
-            current = s.top();
-            s.pop();
-
-            ans.push_back(current->val);
-
-            // Move to right subtree
-            current = current->right;
-        }
+        
+        inOrder(ans, root);
 
         return ans;
     }
