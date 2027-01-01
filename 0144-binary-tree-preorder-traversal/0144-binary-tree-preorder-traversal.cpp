@@ -11,36 +11,21 @@
  */
 class Solution {
 public:
+    void preOrder(vector<int>& ans, TreeNode* node){
+        if(node == nullptr){
+            return;
+        }
+
+        ans.push_back(node->val);
+        preOrder(ans, node->left);
+        preOrder(ans, node->right);
+    }
+
     vector<int> preorderTraversal(TreeNode* root) {
-        stack<TreeNode*> s;
         vector<int> ans;
 
-        if(root == nullptr){
-            return ans;
-        }
+        preOrder(ans, root);
 
-        s.push(root);
-
-        while(!s.empty()){
-
-            // Process top node
-            TreeNode* current = s.top();
-            s.pop();
-
-            ans.push_back(current->val);
-
-            // Push Right child first
-            if(current->right != nullptr){
-                s.push(current->right);
-            }
-
-            // Push Left child later
-            if(current->left != nullptr){
-                s.push(current->left);
-            }
-
-        }
-
-        return ans;  
+        return ans;
     }
 };
