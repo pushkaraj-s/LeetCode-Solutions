@@ -11,23 +11,35 @@
  */
 class Solution {
 public:
-    void postOrder(vector<int>& ans, TreeNode* node){
-        if(node == nullptr){
-            return;
-        }
-
-        postOrder(ans, node->left);
-        postOrder(ans, node->right);
-        ans.push_back(node->val);
-
-        return;
-    }
-
-
     vector<int> postorderTraversal(TreeNode* root) {
         vector<int> ans;
 
-        postOrder(ans, root);
+        if(root == nullptr){
+            return ans;
+        }
+
+        stack<TreeNode*> s1;
+        stack<TreeNode*> s2;
+
+        s1.push(root);
+
+        while(!s1.empty()){
+            TreeNode* current = s1.top();
+            s1.pop();
+
+            ans.push_back(current->val);
+
+            if(current->left != nullptr){
+                s1.push(current->left);
+            }
+
+            if(current->right != nullptr){
+                s1.push(current->right);
+            }
+
+        }
+
+       reverse(ans.begin(), ans.end());
 
         return ans;
     }
