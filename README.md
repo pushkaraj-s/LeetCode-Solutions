@@ -16,6 +16,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0268-missing-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0509-fibonacci-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1486-xor-operation-in-an-array/) | Easy |
@@ -108,6 +109,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0198-house-robber](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0392-is-subsequence](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
+| [0509-fibonacci-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -195,6 +197,7 @@ Each folder is named after the problem number and title and contains the solutio
 | [0234-palindrome-linked-list](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0342-power-of-four](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0394-decode-string](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0394-decode-string/) | Medium |
+| [0509-fibonacci-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -423,4 +426,8 @@ Each folder is named after the problem number and title and contains the solutio
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0075-sort-colors/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/pushkaraj-s/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
